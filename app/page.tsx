@@ -1,0 +1,319 @@
+"use client";
+
+import Image from "next/image";
+import { useState } from "react";
+import {
+  ArrowDown,
+  ArrowUpRight,
+  BriefcaseBusiness,
+  Building2,
+  ExternalLink,
+  GraduationCap,
+  HeartPulse,
+  Landmark,
+  Menu,
+  Sprout,
+  X,
+} from "lucide-react";
+
+const navigation = [
+  ["Home", "#home"],
+  ["About", "#about"],
+  ["Journey", "#journey"],
+  ["Vision", "#vision"],
+  ["ZING", "#zing"],
+  ["Contact", "#contact"],
+];
+
+const visionAreas = [
+  { title: "Economic opportunity", icon: BriefcaseBusiness },
+  { title: "Infrastructure", icon: Building2 },
+  { title: "Education", icon: GraduationCap },
+  { title: "Healthcare", icon: HeartPulse },
+  { title: "Agriculture", icon: Sprout },
+  { title: "Good governance", icon: Landmark },
+];
+
+export default function Home() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  return (
+    <main>
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0d2d28]/95 backdrop-blur-md">
+        <nav className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-5 lg:px-8" aria-label="Main navigation">
+          <a href="#home" className="group flex items-center gap-3 text-white" aria-label="Anderson Mtalaki - Home">
+            <span className="grid h-10 w-10 place-items-center rounded-full border border-[#d0b36a]/70 font-serif text-xl text-[#d0b36a]">AM</span>
+            <span className="hidden text-[13px] font-semibold tracking-[0.16em] sm:block">ANDERSON MTALAKI</span>
+          </a>
+
+          <div className="hidden items-center gap-7 lg:flex">
+            {navigation.map(([label, href]) => (
+              <a key={href} href={href} className="nav-link text-[13px] font-medium text-white/75">
+                {label}
+              </a>
+            ))}
+          </div>
+
+          <a href="#contact" className="hidden rounded-full border border-[#d0b36a]/60 px-5 py-2.5 text-xs font-semibold text-[#e5d39f] transition hover:bg-[#d0b36a] hover:text-[#0d2d28] lg:block">
+            Get in touch
+          </a>
+
+          <button
+            type="button"
+            className="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white lg:hidden"
+            aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? <X size={18} /> : <Menu size={20} />}
+          </button>
+        </nav>
+
+        {menuOpen && (
+          <div id="mobile-menu" className="border-t border-white/10 bg-[#0d2d28] px-5 py-5 lg:hidden">
+            <div className="mx-auto flex max-w-[1240px] flex-col">
+              {navigation.map(([label, href]) => (
+                <a key={href} href={href} onClick={() => setMenuOpen(false)} className="border-b border-white/10 py-3 text-sm text-white/80">
+                  {label}
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+      </header>
+
+      <section id="home" className="relative min-h-[760px] overflow-hidden bg-[#0d2d28] text-white pt-[76px]">
+        <div className="absolute inset-0 hero-grid opacity-35" aria-hidden="true" />
+        <div className="absolute -right-28 top-24 h-[480px] w-[480px] rounded-full bg-[#b5a56f]/10 blur-[100px]" aria-hidden="true" />
+
+        <div className="relative mx-auto grid min-h-[684px] max-w-[1240px] items-center gap-10 px-5 py-16 lg:grid-cols-[1.08fr_.92fr] lg:px-8">
+          <div className="relative z-10 max-w-[650px]">
+            <div className="mb-7 flex items-center gap-3">
+              <span className="h-px w-12 bg-[#d0b36a]" />
+              <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#d8c783]">Leadership for Taita-Taveta</p>
+            </div>
+            <h1 className="font-serif text-[clamp(3.7rem,8vw,7.2rem)] leading-[0.86] tracking-[-0.055em]">
+              Anderson
+              <span className="mt-3 block text-[#d4c078] italic">Mtalaki</span>
+            </h1>
+            <p className="mt-8 max-w-[550px] text-lg leading-8 text-white/72">
+              Engineering leadership, public service and a belief in accountable progress for the people of Taita-Taveta County.
+            </p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#d0b36a] px-6 py-4 text-sm font-bold text-[#0d2d28] transition hover:bg-[#e2ca87]">
+                Meet Anderson <ArrowDown size={16} />
+              </a>
+              <a href="#vision" className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:border-[#d0b36a] hover:text-[#d8c783]">
+                Explore the vision
+              </a>
+            </div>
+          </div>
+
+          <div className="relative mx-auto h-[520px] w-full max-w-[470px] lg:h-[610px]">
+            <div className="absolute inset-x-3 bottom-0 top-12 rounded-t-[240px] border border-[#d0b36a]/25" />
+            <div className="absolute bottom-0 left-1/2 h-[560px] w-[420px] -translate-x-1/2 overflow-hidden rounded-t-[210px] bg-[#183c35] lg:h-[590px]">
+              <Image
+                src="/images/Anderson-Mtaliki-photo-KPA.png"
+                alt="Portrait of Anderson M. Mtalaki"
+                fill
+                priority
+                sizes="(max-width: 1024px) 420px, 470px"
+                className="object-cover object-[50%_36%]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#09231f]/35 via-transparent to-transparent" />
+            </div>
+            <div className="absolute bottom-7 right-0 max-w-[180px] rounded-sm border-l-2 border-[#d0b36a] bg-[#09231f]/90 px-5 py-4 text-xs leading-5 text-white/75">
+              Publicly associated professional: Kenya Ports Authority
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="bg-[#f4f1e8] px-5 py-24 lg:px-8 lg:py-32">
+        <div className="mx-auto grid max-w-[1240px] gap-14 lg:grid-cols-[.72fr_1.28fr]">
+          <div>
+            <p className="eyebrow">About Anderson</p>
+            <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+              A public-minded
+              <span className="block italic text-[#728261]">path of service.</span>
+            </h2>
+          </div>
+
+          <div className="border-l border-[#17362f]/15 pl-8 lg:pl-14">
+            <p className="text-xl leading-9 text-[#2e453f] sm:text-2xl sm:leading-[1.55]">
+              Anderson M. Mtalaki is publicly identified as an engineering and management professional with a career associated with Kenya Ports Authority.
+            </p>
+            <p className="mt-7 max-w-[720px] leading-8 text-[#5c6b66]">
+              This official website is being prepared as a reliable introduction to his background, aspirations and public leadership principles. Exact biographical, academic and professional details are being confirmed before publication.
+            </p>
+
+            <div className="mt-10 grid gap-px overflow-hidden border-y border-[#17362f]/10 bg-[#17362f]/10 sm:grid-cols-3">
+              {[
+                ["Background", "Confirmation required"],
+                ["Education", "Details to verify"],
+                ["Community work", "Information pending"],
+              ].map(([label, value]) => (
+                <div key={label} className="bg-[#f4f1e8] px-5 py-6">
+                  <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">{label}</p>
+                  <p className="mt-2 text-sm text-[#354841]">{value}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="journey" className="bg-white px-5 py-24 lg:px-8 lg:py-32">
+        <div className="mx-auto max-w-[1240px]">
+          <div className="grid items-end gap-8 lg:grid-cols-2">
+            <div>
+              <p className="eyebrow">Professional journey</p>
+              <h2 className="mt-5 max-w-[700px] font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+                Experience in
+                <span className="block italic text-[#728261]">engineering leadership.</span>
+              </h2>
+            </div>
+            <p className="max-w-[480px] justify-self-end leading-8 text-[#66756f]">
+              A concise professional profile will be published once key dates, qualifications and achievements have been verified.
+            </p>
+          </div>
+
+          <div className="mt-16 grid border-t border-[#17362f]/15 lg:grid-cols-2">
+            <article className="border-b border-[#17362f]/15 py-9 lg:border-r lg:pr-10">
+              <div className="flex items-start gap-5">
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#17362f] text-[#d4c078]"><Building2 size={20} /></span>
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Publicly reported role</p>
+                  <h3 className="mt-3 font-serif text-2xl text-[#17362f]">General Manager, Engineering Services</h3>
+                  <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority</p>
+                  <p className="mt-5 max-w-[480px] text-sm leading-7 text-[#6a7973]">
+                    A 2023 Kalmar publication identifies Anderson M. Mtalaki with this role. Employment history and exact dates require final confirmation.
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article className="border-b border-[#17362f]/15 py-9 lg:pl-10">
+              <div className="flex items-start gap-5">
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[#17362f]/20 text-[#17362f]"><GraduationCap size={20} /></span>
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Education & training</p>
+                  <h3 className="mt-3 font-serif text-2xl text-[#17362f]">Engineering and management background</h3>
+                  <p className="mt-2 text-sm font-semibold text-[#596861]">Qualifications to be confirmed</p>
+                  <p className="mt-5 max-w-[480px] text-sm leading-7 text-[#6a7973]">
+                    Publicly visible professional profiles indicate an engineering and management education. Institutions and award dates remain subject to verification.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="vision" className="bg-[#17362f] px-5 py-24 text-white lg:px-8 lg:py-32">
+        <div className="mx-auto max-w-[1240px]">
+          <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#d4c078]">Vision & priorities</p>
+              <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em]">
+                A framework for
+                <span className="block italic text-[#d4c078]">shared progress.</span>
+              </h2>
+            </div>
+            <div className="lg:pt-10">
+              <p className="max-w-[650px] text-xl leading-9 text-white/78">
+                Taita-Taveta&apos;s future deserves thoughtful leadership, practical decisions and sustained accountability.
+              </p>
+              <p className="mt-5 max-w-[650px] leading-8 text-white/55">
+                The areas below represent possible themes for public discussion, not confirmed policy commitments. Detailed priorities will be published only after they are formally approved.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-16 grid border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-3">
+            {visionAreas.map(({ title, icon: Icon }) => (
+              <article key={title} className="group min-h-[180px] border-b border-r border-white/10 p-7 transition hover:bg-white/[0.035]">
+                <Icon className="text-[#d4c078]" size={22} strokeWidth={1.6} />
+                <h3 className="mt-12 font-serif text-2xl">{title}</h3>
+                <p className="mt-2 text-xs uppercase tracking-[0.14em] text-white/35">Area for consultation</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="zing" className="overflow-hidden bg-[#ece6d7] px-5 py-24 lg:px-8 lg:py-32">
+        <div className="mx-auto max-w-[1240px]">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="eyebrow">ZING principles</p>
+              <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+                What guides
+                <span className="block italic text-[#728261]">the leadership.</span>
+              </h2>
+            </div>
+            <p className="max-w-[300px] border-l border-[#17362f]/15 pl-5 text-xs leading-6 text-[#6b786f]">
+              Publicly referenced branding. Wording and use require confirmation from the authorised team.
+            </p>
+          </div>
+
+          <div className="mt-16 grid overflow-hidden border border-[#17362f]/10 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["Z", "Zeal", "Purpose"],
+              ["I", "Integrity", "Trust"],
+              ["N", "New Vision", "Progress"],
+              ["G", "Good Governance", "Accountability"],
+            ].map(([letter, title, subtitle], index) => (
+              <article key={letter} className="relative min-h-[290px] border-b border-[#17362f]/10 p-8 last:border-b-0 sm:[&:nth-child(odd)]:border-r lg:border-b-0 lg:border-r lg:last:border-r-0">
+                <span className="absolute right-5 top-3 font-serif text-[110px] leading-none text-[#17362f]/[0.055]">{letter}</span>
+                <div className="relative flex h-full flex-col justify-between">
+                  <span className="grid h-10 w-10 place-items-center rounded-full border border-[#17362f]/20 font-serif text-xl text-[#17362f]">{letter}</span>
+                  <div>
+                    <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#728261]">0{index + 1}</p>
+                    <h3 className="mt-3 font-serif text-3xl text-[#17362f]">{title}</h3>
+                    <p className="mt-2 text-sm text-[#728261]">{subtitle}</p>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="bg-[#d7c990] px-5 py-20 lg:px-8 lg:py-24">
+        <div className="mx-auto grid max-w-[1240px] items-center gap-10 lg:grid-cols-[1fr_auto]">
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#17362f]/65">Stay connected</p>
+            <h2 className="mt-4 max-w-[760px] font-serif text-[clamp(2.8rem,5vw,5rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+              Follow the public journey.
+            </h2>
+          </div>
+          <a
+            href="https://www.facebook.com/andresen.matlaki"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 rounded-full bg-[#17362f] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#0d2d28]"
+          >
+            <ExternalLink size={17} /> Facebook <ArrowUpRight size={16} />
+          </a>
+        </div>
+      </section>
+
+      <footer className="bg-[#09231f] px-5 py-10 text-white lg:px-8">
+        <div className="mx-auto flex max-w-[1240px] flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-3">
+            <span className="grid h-9 w-9 place-items-center rounded-full border border-[#d0b36a]/60 font-serif text-sm text-[#d0b36a]">AM</span>
+            <div>
+              <p className="text-xs font-semibold tracking-[0.14em]">ANDERSON MTALAKI</p>
+              <p className="mt-1 text-[11px] text-white/40">Taita-Taveta County</p>
+            </div>
+          </div>
+          <p className="text-[11px] leading-5 text-white/35">
+            Official contact details and campaign information are pending confirmation.
+          </p>
+        </div>
+      </footer>
+    </main>
+  );
+}
