@@ -142,23 +142,44 @@ export default function Home() {
 
           <div className="border-l border-[#17362f]/15 pl-8 lg:pl-14">
             <p className="text-xl leading-9 text-[#2e453f] sm:text-2xl sm:leading-[1.55]">
-              Anderson M. Mtalaki is publicly identified as an engineering and management professional with a career associated with Kenya Ports Authority.
+              Anderson Mtalaki is a Kenyan engineering and management professional whose career has been closely associated with the maritime, port operations and infrastructure sector.
             </p>
             <p className="mt-7 max-w-[720px] leading-8 text-[#5c6b66]">
-              This official website is being prepared as a reliable introduction to his background, aspirations and public leadership principles. Exact biographical, academic and professional details are being confirmed before publication.
+              Through his professional journey at the Kenya Ports Authority (KPA), he has been involved in the technical and operational environment that supports Kenya&apos;s maritime trade and the movement of cargo across East and Central Africa.
+            </p>
+            <p className="mt-5 max-w-[720px] leading-8 text-[#5c6b66]">
+              His professional experience includes engineering and technical management responsibilities at KPA. He has served as Principal Mechanical Engineer and subsequently held the position of General Manager, Engineering Services, documented in public reporting in 2022 and 2023.
+            </p>
+            <p className="mt-5 max-w-[720px] leading-8 text-[#5c6b66]">
+              Anderson&apos;s work has brought him into contact with port infrastructure, engineering services, cargo-handling equipment, operational efficiency and institutional management.
             </p>
 
             <div className="mt-10 grid gap-px overflow-hidden border-y border-[#17362f]/10 bg-[#17362f]/10 sm:grid-cols-3">
               {[
-                ["Background", "Confirmation required"],
-                ["Education", "Details to verify"],
-                ["Community work", "Information pending"],
+                ["Background", "Engineering and management"],
+                ["Education", "BSc Mechanical Engineering"],
+                ["Community work", "Undugu Mentorship Initiative"],
               ].map(([label, value]) => (
                 <div key={label} className="bg-[#f4f1e8] px-5 py-6">
                   <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">{label}</p>
                   <p className="mt-2 text-sm text-[#354841]">{value}</p>
                 </div>
               ))}
+            </div>
+
+            <div className="mt-10 grid gap-8 border-t border-[#17362f]/10 pt-10 sm:grid-cols-2">
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
+                <p className="mt-3 leading-7 text-[#5c6b66]">
+                  Anderson&apos;s publicly available profile identifies the University of Nairobi as part of his academic background, including a Bachelor of Science in Mechanical Engineering and a Master&apos;s degree.
+                </p>
+              </div>
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Leadership development</p>
+                <p className="mt-3 leading-7 text-[#5c6b66]">
+                  His professional development includes project management, strategic management and arbitration. His research examined cultural influences in strategic change implementation in state corporations, using the Kenya Ports Authority as a case study.
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -175,7 +196,7 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-[480px] justify-self-end leading-8 text-[#66756f]">
-              A concise professional profile will be published once key dates, qualifications and achievements have been verified.
+              A career shaped through engineering, technical management and institutional leadership in Kenya&apos;s port and maritime sector.
             </p>
           </div>
 
@@ -188,7 +209,10 @@ export default function Home() {
                   <h3 className="mt-3 font-serif text-2xl text-[#17362f]">General Manager, Engineering Services</h3>
                   <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority</p>
                   <p className="mt-5 max-w-[480px] text-sm leading-7 text-[#6a7973]">
-                    A 2023 Kalmar publication identifies Anderson M. Mtalaki with this role. Employment history and exact dates require final confirmation.
+                    This senior management role was documented in public reporting in 2022 and 2023. His responsibilities have been associated with engineering services and technical management.
+                  </p>
+                  <p className="mt-3 max-w-[480px] text-sm leading-7 text-[#6a7973]">
+                    In a February 2023 Kalmar publication, Anderson discussed KPA&apos;s relationship with reliable port equipment, maintenance, operational flexibility and efficiency.
                   </p>
                 </div>
               </div>
@@ -200,13 +224,28 @@ export default function Home() {
                 <div>
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Education & training</p>
                   <h3 className="mt-3 font-serif text-2xl text-[#17362f]">Engineering and management background</h3>
-                  <p className="mt-2 text-sm font-semibold text-[#596861]">Qualifications to be confirmed</p>
+                  <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi</p>
                   <p className="mt-5 max-w-[480px] text-sm leading-7 text-[#6a7973]">
-                    Publicly visible professional profiles indicate an engineering and management education. Institutions and award dates remain subject to verification.
+                    Anderson&apos;s publicly available profile lists a Bachelor of Science in Mechanical Engineering and a Master&apos;s degree.
                   </p>
                 </div>
               </div>
             </article>
+          </div>
+
+          <div className="mt-10 grid gap-8 border-t border-[#17362f]/15 pt-10 lg:grid-cols-2">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Mentorship & community</p>
+              <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
+                Anderson&apos;s public profile identifies involvement in the Undugu Mentorship Initiative dating back to December 2010. The initiative supports students through mentorship, personal development and exposure to guidance.
+              </p>
+            </div>
+            <div>
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Looking towards Taita-Taveta</p>
+              <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
+                Anderson has been publicly reported as aspiring to contest the Taita-Taveta County governorship in the 2027 General Election. His professional experience informs the public profile he brings to county leadership.
+              </p>
+            </div>
           </div>
         </div>
       </section>
