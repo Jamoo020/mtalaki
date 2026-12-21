@@ -26,12 +26,36 @@ const navigation = [
 ];
 
 const visionAreas = [
-  { title: "Economic opportunity", icon: BriefcaseBusiness },
-  { title: "Infrastructure", icon: Building2 },
-  { title: "Education", icon: GraduationCap },
-  { title: "Healthcare", icon: HeartPulse },
-  { title: "Agriculture", icon: Sprout },
-  { title: "Good governance", icon: Landmark },
+  {
+    title: "Economic Opportunity",
+    icon: BriefcaseBusiness,
+    description: "From Voi&apos;s business centres to enterprises across Taita-Taveta, local economic growth begins with creating opportunities for people to build sustainable livelihoods.",
+  },
+  {
+    title: "Infrastructure",
+    icon: Building2,
+    description: "Communities need reliable roads, water and essential services. Better connectivity matters to families, businesses and communities throughout the county.",
+  },
+  {
+    title: "Education",
+    icon: GraduationCap,
+    description: "Every child in Taita-Taveta deserves the opportunity to learn, develop skills and pursue a meaningful future, regardless of where they grow up.",
+  },
+  {
+    title: "Healthcare",
+    icon: HeartPulse,
+    description: "Access to quality healthcare should matter equally to families in urban centres and those living in more remote communities.",
+  },
+  {
+    title: "Agriculture",
+    icon: Sprout,
+    description: "Agriculture remains important to livelihoods across the county. Supporting farmers, improving market access and strengthening food security deserve attention.",
+  },
+  {
+    title: "Good Governance",
+    icon: Landmark,
+    description: "The people of Taita-Taveta deserve transparent institutions, accountable leadership and public services guided by responsibility and integrity.",
+  },
 ];
 
 export default function Home() {
@@ -279,11 +303,12 @@ export default function Home() {
           </div>
 
           <div className="mt-16 grid border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-3">
-            {visionAreas.map(({ title, icon: Icon }) => (
-              <article key={title} className="group min-h-[180px] border-b border-r border-white/10 p-7 transition hover:bg-white/[0.035]">
+            {visionAreas.map(({ title, icon: Icon, description }) => (
+              <article key={title} className="group min-h-[260px] border-b border-r border-white/10 p-7 transition hover:bg-white/[0.035]">
                 <Icon className="text-[#d4c078]" size={22} strokeWidth={1.6} />
-                <h3 className="mt-12 font-serif text-2xl">{title}</h3>
-                <p className="mt-2 text-xs uppercase tracking-[0.14em] text-white/35">Area for consultation</p>
+                <h3 className="mt-8 font-serif text-2xl">{title}</h3>
+                <p className="mt-4 max-w-[330px] text-sm leading-7 text-white/60">{description}</p>
+                <p className="mt-5 text-xs uppercase tracking-[0.14em] text-white/35">Area for consultation</p>
               </article>
             ))}
           </div>
