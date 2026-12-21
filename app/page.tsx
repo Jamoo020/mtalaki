@@ -294,6 +294,9 @@ export default function Home() {
             </div>
             <div className="lg:pt-10">
               <p className="max-w-[650px] text-xl leading-9 text-white/78">
+                Taita-Taveta&apos;s future deserves thoughtful leadership, practical decisions and sustained accountability.
+              </p>
+              <p className="mt-5 max-w-[650px] text-lg leading-8 text-white/78">
                 I believe in a Taita-Taveta where every community has the opportunity to grow, every person has a chance to thrive, and development creates meaningful opportunities for generations to come.
               </p>
               <p className="mt-5 max-w-[650px] leading-8 text-white/55">
