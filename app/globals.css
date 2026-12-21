@@ -3,6 +3,9 @@
 :root {
   --background: #f4f1e8;
   --foreground: #17362f;
+  --odm-orange: #f58220;
+  --odm-orange-light: #ff9d3d;
+  --odm-blue: #2f7da8;
 }
 
 @theme inline {
@@ -34,7 +37,7 @@ button {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #d0b36a;
+  outline: 2px solid var(--odm-orange);
   outline-offset: 4px;
 }
 
@@ -71,7 +74,7 @@ button:focus-visible {
   left: 0;
   height: 1px;
   transform: scaleX(0);
-  background: #d0b36a;
+  background: var(--odm-orange);
   transition: transform 180ms ease;
 }
 

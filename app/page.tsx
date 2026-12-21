@@ -66,7 +66,7 @@ export default function Home() {
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0d2d28]/95 backdrop-blur-md">
         <nav className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-5 lg:px-8" aria-label="Main navigation">
           <a href="#home" className="group flex items-center gap-3 text-white" aria-label="Anderson Mtalaki - Home">
-            <span className="grid h-10 w-10 place-items-center rounded-full border border-[#d0b36a]/70 font-serif text-xl text-[#d0b36a]">AM</span>
+            <span className="grid h-10 w-10 place-items-center rounded-full border border-[#f58220]/80 font-serif text-xl text-[#f58220]">AM</span>
             <span className="hidden text-[13px] font-semibold tracking-[0.16em] sm:block">ANDERSON MTALAKI</span>
           </a>
 
@@ -78,7 +78,7 @@ export default function Home() {
             ))}
           </div>
 
-          <a href="#contact" className="hidden rounded-full border border-[#d0b36a]/60 px-5 py-2.5 text-xs font-semibold text-[#e5d39f] transition hover:bg-[#d0b36a] hover:text-[#0d2d28] lg:block">
+          <a href="#contact" className="hidden rounded-full border border-[#f58220]/70 px-5 py-2.5 text-xs font-semibold text-[#ff9d3d] transition hover:bg-[#f58220] hover:text-[#0d2d28] lg:block">
             Get in touch
           </a>
 
@@ -109,36 +109,36 @@ export default function Home() {
 
       <section id="home" className="relative min-h-[760px] overflow-hidden bg-[#0d2d28] text-white pt-[76px]">
         <div className="absolute inset-0 hero-grid opacity-35" aria-hidden="true" />
-        <div className="absolute -right-28 top-24 h-[480px] w-[480px] rounded-full bg-[#b5a56f]/10 blur-[100px]" aria-hidden="true" />
+        <div className="absolute -right-28 top-24 h-[480px] w-[480px] rounded-full bg-[#f58220]/10 blur-[100px]" aria-hidden="true" />
 
         <div className="relative mx-auto grid min-h-[684px] max-w-[1240px] items-center gap-10 px-5 py-16 lg:grid-cols-[1.08fr_.92fr] lg:px-8">
           <div className="relative z-10 max-w-[650px]">
             <div className="mb-7 flex items-center gap-3">
-              <span className="h-px w-12 bg-[#d0b36a]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#d8c783]">Leadership for Taita-Taveta</p>
+              <span className="h-px w-12 bg-[#f58220]" />
+              <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#ff9d3d]">Leadership for Taita-Taveta</p>
             </div>
             <h1 className="font-serif text-[clamp(3.7rem,8vw,7.2rem)] leading-[0.86] tracking-[-0.055em]">
               Anderson
-              <span className="mt-3 block text-[#d4c078] italic">Mtalaki</span>
+              <span className="mt-3 block text-[#f58220] italic">Mtalaki</span>
             </h1>
             <p className="mt-8 max-w-[550px] text-base font-semibold leading-8 tracking-[0.02em] text-white/82 sm:text-lg">
-              Engineer <span className="mx-2 text-[#d4c078]" aria-hidden="true">|</span> Governor 2027 <span className="mx-2 text-[#d4c078]" aria-hidden="true">|</span> Taita-Taveta County
+              Engineer <span className="mx-2 text-[#f58220]" aria-hidden="true">|</span> Governor 2027 <span className="mx-2 text-[#f58220]" aria-hidden="true">|</span> Taita-Taveta County
             </p>
             <p className="mt-5 max-w-[550px] text-lg leading-8 text-white/72">
               Engineering leadership, public service and a belief in accountable progress for the people of Taita-Taveta County
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#d0b36a] px-6 py-4 text-sm font-bold text-[#0d2d28] transition hover:bg-[#e2ca87]">
+              <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#f58220] px-6 py-4 text-sm font-bold text-[#0d2d28] transition hover:bg-[#ff9d3d]">
                 Meet Anderson <ArrowDown size={16} />
               </a>
-              <a href="#vision" className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:border-[#d0b36a] hover:text-[#d8c783]">
+              <a href="#vision" className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:border-[#f58220] hover:text-[#ff9d3d]">
                 Explore the vision
               </a>
             </div>
           </div>
 
           <div className="relative mx-auto h-[520px] w-full max-w-[470px] lg:h-[610px]">
-            <div className="absolute inset-x-3 bottom-0 top-12 rounded-t-[240px] border border-[#d0b36a]/25" />
+            <div className="absolute inset-x-3 bottom-0 top-12 rounded-t-[240px] border border-[#f58220]/25" />
             <div className="absolute bottom-0 left-1/2 h-[560px] w-[420px] -translate-x-1/2 overflow-hidden rounded-t-[210px] bg-[#183c35] lg:h-[590px]">
               <Image
                 src="/images/Anderson-Mtaliki-photo-KPA.png"
@@ -150,7 +150,7 @@ export default function Home() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#09231f]/35 via-transparent to-transparent" />
             </div>
-            <div className="absolute bottom-7 right-0 max-w-[180px] rounded-sm border-l-2 border-[#d0b36a] bg-[#09231f]/90 px-5 py-4 text-xs leading-5 text-white/75">
+            <div className="absolute bottom-7 right-0 max-w-[180px] rounded-sm border-l-2 border-[#f58220] bg-[#09231f]/90 px-5 py-4 text-xs leading-5 text-white/75">
               Publicly associated professional: Kenya Ports Authority
             </div>
           </div>
@@ -230,7 +230,7 @@ export default function Home() {
           <div className="mt-16 border-t border-[#17362f]/15">
             <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Engineering career</p>
-              <div className="border-l border-[#d0b36a] pl-6">
+              <div className="border-l border-[#f58220] pl-6">
                 <h3 className="font-serif text-2xl text-[#17362f]">Principal Mechanical Engineer</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
@@ -241,7 +241,7 @@ export default function Home() {
 
             <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Senior management</p>
-              <div className="border-l border-[#d0b36a] pl-6">
+              <div className="border-l border-[#f58220] pl-6">
                 <h3 className="font-serif text-2xl text-[#17362f]">General Manager, Engineering Services</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority · 2022–2023 public reporting</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
@@ -255,7 +255,7 @@ export default function Home() {
 
             <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
-              <div className="border-l border-[#d0b36a] pl-6">
+              <div className="border-l border-[#f58220] pl-6">
                 <h3 className="font-serif text-2xl text-[#17362f]">Mechanical Engineering and Institutional Leadership</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
@@ -286,10 +286,10 @@ export default function Home() {
         <div className="mx-auto max-w-[1240px]">
           <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#d4c078]">Vision & priorities</p>
+              <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#f58220]">Vision & priorities</p>
               <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em]">
                 A framework for
-                <span className="block italic text-[#d4c078]">shared progress.</span>
+                <span className="block italic text-[#f58220]">shared progress.</span>
               </h2>
             </div>
             <div className="lg:pt-10">
@@ -305,7 +305,7 @@ export default function Home() {
           <div className="mt-16 grid border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-3">
             {visionAreas.map(({ title, icon: Icon, description }) => (
               <article key={title} className="group min-h-[260px] border-b border-r border-white/10 p-7 transition hover:bg-white/[0.035]">
-                <Icon className="text-[#d4c078]" size={22} strokeWidth={1.6} />
+                <Icon className="text-[#f58220]" size={22} strokeWidth={1.6} />
                 <h3 className="mt-8 font-serif text-2xl">{title}</h3>
                 <p className="mt-4 max-w-[330px] text-sm leading-7 text-white/60">{description}</p>
               </article>
@@ -318,7 +318,7 @@ export default function Home() {
         <div className="mx-auto max-w-[1240px]">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
-              <p className="eyebrow">ZING principles</p>
+              <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#2f7da8]">ZING principles</p>
               <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
                 What guides
                 <span className="block italic text-[#728261]">the leadership.</span>
@@ -339,9 +339,9 @@ export default function Home() {
               <article key={letter} className="relative min-h-[290px] border-b border-[#17362f]/10 p-8 last:border-b-0 sm:[&:nth-child(odd)]:border-r lg:border-b-0 lg:border-r lg:last:border-r-0">
                 <span className="absolute right-5 top-3 font-serif text-[110px] leading-none text-[#17362f]/[0.055]">{letter}</span>
                 <div className="relative flex h-full flex-col justify-between">
-                  <span className="grid h-10 w-10 place-items-center rounded-full border border-[#17362f]/20 font-serif text-xl text-[#17362f]">{letter}</span>
+                  <span className="grid h-10 w-10 place-items-center rounded-full border border-[#f58220]/60 font-serif text-xl text-[#f58220]">{letter}</span>
                   <div>
-                    <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#728261]">0{index + 1}</p>
+                    <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#f58220]">0{index + 1}</p>
                     <h3 className="mt-3 font-serif text-3xl text-[#17362f]">{title}</h3>
                     <p className="mt-2 text-sm text-[#728261]">{subtitle}</p>
                   </div>
@@ -352,7 +352,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="bg-[#d7c990] px-5 py-20 lg:px-8 lg:py-24">
+      <section id="contact" className="bg-[#f58220] px-5 py-20 lg:px-8 lg:py-24">
         <div className="mx-auto grid max-w-[1240px] items-center gap-10 lg:grid-cols-[1fr_auto]">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#17362f]/65">Stay connected</p>
@@ -384,7 +384,7 @@ export default function Home() {
       <footer className="bg-[#09231f] px-5 py-10 text-white lg:px-8">
         <div className="mx-auto flex max-w-[1240px] flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
-            <span className="grid h-9 w-9 place-items-center rounded-full border border-[#d0b36a]/60 font-serif text-sm text-[#d0b36a]">AM</span>
+            <span className="grid h-9 w-9 place-items-center rounded-full border border-[#f58220]/80 font-serif text-sm text-[#f58220]">AM</span>
             <div>
               <p className="text-xs font-semibold tracking-[0.14em]">ANDERSON MTALAKI</p>
               <p className="mt-1 text-[11px] text-white/40">Taita-Taveta County</p>
