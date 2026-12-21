@@ -66,19 +66,19 @@ export default function Home() {
       <header className="fixed inset-x-0 top-0 z-50 border-b border-[#174a73]/15 bg-[#f58220]/95 backdrop-blur-md">
         <nav className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-5 lg:px-8" aria-label="Main navigation">
           <a href="#home" className="group flex items-center gap-3 text-white" aria-label="Anderson Mtalaki - Home">
-            <span className="grid h-10 w-10 place-items-center rounded-full border border-[#174a73]/70 font-serif text-xl text-[#174a73]">AM</span>
-            <span className="hidden text-[13px] font-semibold tracking-[0.16em] sm:block">ANDERSON MTALAKI</span>
+            <span className="grid h-10 w-10 place-items-center rounded-full border border-white/80 font-serif text-xl text-white">AM</span>
+            <span className="hidden text-[13px] font-semibold tracking-[0.16em] text-white sm:block">ANDERSON MTALAKI</span>
           </a>
 
           <div className="hidden items-center gap-7 lg:flex">
             {navigation.map(([label, href]) => (
-              <a key={href} href={href} className="nav-link text-[13px] font-medium text-[#174a73]/85">
+              <a key={href} href={href} className="nav-link text-[13px] font-medium text-white/90">
                 {label}
               </a>
             ))}
           </div>
 
-          <a href="#contact" className="hidden rounded-full border border-[#174a73]/50 px-5 py-2.5 text-xs font-semibold text-[#174a73] transition hover:bg-[#174a73] hover:text-white lg:block">
+          <a href="#contact" className="hidden rounded-full border border-white/70 px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-white hover:text-[#f58220] lg:block">
             Get in touch
           </a>
 
@@ -95,10 +95,10 @@ export default function Home() {
         </nav>
 
         {menuOpen && (
-          <div id="mobile-menu" className="border-t border-[#174a73]/15 bg-[#f58220] px-5 py-5 lg:hidden">
+          <div id="mobile-menu" className="border-t border-white/30 bg-[#f58220] px-5 py-5 lg:hidden">
             <div className="mx-auto flex max-w-[1240px] flex-col">
               {navigation.map(([label, href]) => (
-                <a key={href} href={href} onClick={() => setMenuOpen(false)} className="border-b border-white/10 py-3 text-sm text-white/80">
+                <a key={href} href={href} onClick={() => setMenuOpen(false)} className="border-b border-white/30 py-3 text-sm text-white">
                   {label}
                 </a>
               ))}
@@ -381,13 +381,13 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="bg-[#f58220] px-5 py-10 text-[#174a73] lg:px-8">
+      <footer className="bg-[#f58220] px-5 py-10 text-white lg:px-8">
         <div className="mx-auto flex max-w-[1240px] flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
-            <span className="grid h-9 w-9 place-items-center rounded-full border border-[#174a73]/70 font-serif text-sm text-[#174a73]">AM</span>
+            <span className="grid h-9 w-9 place-items-center rounded-full border border-white/80 font-serif text-sm text-white">AM</span>
             <div>
-              <p className="text-xs font-semibold tracking-[0.14em]">ANDERSON MTALAKI</p>
-              <p className="mt-1 text-[11px] text-[#174a73]/70">Taita-Taveta County</p>
+              <p className="text-xs font-semibold tracking-[0.14em] text-white">ANDERSON MTALAKI</p>
+              <p className="mt-1 text-[11px] text-white/75">Taita-Taveta County</p>
             </div>
           </div>
         </div>

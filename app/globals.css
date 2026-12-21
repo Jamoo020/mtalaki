@@ -79,7 +79,7 @@ button:focus-visible {
 }
 
 .nav-link:hover {
-  color: #174a73;
+  color: white;
 }
 
 .nav-link:hover::after {
