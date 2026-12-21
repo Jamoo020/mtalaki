@@ -63,7 +63,7 @@ export default function Home() {
 
   return (
     <main>
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#0d2d28]/95 backdrop-blur-md">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#12344f]/95 backdrop-blur-md">
         <nav className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-5 lg:px-8" aria-label="Main navigation">
           <a href="#home" className="group flex items-center gap-3 text-white" aria-label="Anderson Mtalaki - Home">
             <span className="grid h-10 w-10 place-items-center rounded-full border border-[#f58220]/80 font-serif text-xl text-[#f58220]">AM</span>
@@ -78,7 +78,7 @@ export default function Home() {
             ))}
           </div>
 
-          <a href="#contact" className="hidden rounded-full border border-[#f58220]/70 px-5 py-2.5 text-xs font-semibold text-[#ff9d3d] transition hover:bg-[#f58220] hover:text-[#0d2d28] lg:block">
+          <a href="#contact" className="hidden rounded-full border border-[#f58220]/70 px-5 py-2.5 text-xs font-semibold text-[#ff9d3d] transition hover:bg-[#f58220] hover:text-[#12344f] lg:block">
             Get in touch
           </a>
 
@@ -95,7 +95,7 @@ export default function Home() {
         </nav>
 
         {menuOpen && (
-          <div id="mobile-menu" className="border-t border-white/10 bg-[#0d2d28] px-5 py-5 lg:hidden">
+          <div id="mobile-menu" className="border-t border-white/10 bg-[#12344f] px-5 py-5 lg:hidden">
             <div className="mx-auto flex max-w-[1240px] flex-col">
               {navigation.map(([label, href]) => (
                 <a key={href} href={href} onClick={() => setMenuOpen(false)} className="border-b border-white/10 py-3 text-sm text-white/80">
@@ -107,7 +107,7 @@ export default function Home() {
         )}
       </header>
 
-      <section id="home" className="relative min-h-[760px] overflow-hidden bg-[#0d2d28] text-white pt-[76px]">
+      <section id="home" className="relative min-h-[760px] overflow-hidden bg-[#12344f] text-white pt-[76px]">
         <div className="absolute inset-0 hero-grid opacity-35" aria-hidden="true" />
         <div className="absolute -right-28 top-24 h-[480px] w-[480px] rounded-full bg-[#f58220]/10 blur-[100px]" aria-hidden="true" />
 
@@ -128,7 +128,7 @@ export default function Home() {
               Engineering leadership, public service and a belief in accountable progress for the people of Taita-Taveta County
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#f58220] px-6 py-4 text-sm font-bold text-[#0d2d28] transition hover:bg-[#ff9d3d]">
+              <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#f58220] px-6 py-4 text-sm font-bold text-[#12344f] transition hover:bg-[#ff9d3d]">
                 Meet Anderson <ArrowDown size={16} />
               </a>
               <a href="#vision" className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:border-[#f58220] hover:text-[#ff9d3d]">
@@ -139,7 +139,7 @@ export default function Home() {
 
           <div className="relative mx-auto h-[520px] w-full max-w-[470px] lg:h-[610px]">
             <div className="absolute inset-x-3 bottom-0 top-12 rounded-t-[240px] border border-[#f58220]/25" />
-            <div className="absolute bottom-0 left-1/2 h-[560px] w-[420px] -translate-x-1/2 overflow-hidden rounded-t-[210px] bg-[#183c35] lg:h-[590px]">
+            <div className="absolute bottom-0 left-1/2 h-[560px] w-[420px] -translate-x-1/2 overflow-hidden rounded-t-[210px] bg-[#1d5275] lg:h-[590px]">
               <Image
                 src="/images/Anderson-Mtaliki-photo-KPA.png"
                 alt="Portrait of Anderson M. Mtalaki"
@@ -148,9 +148,9 @@ export default function Home() {
                 sizes="(max-width: 1024px) 420px, 470px"
                 className="object-cover object-[50%_36%]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#09231f]/35 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0b2d45]/35 via-transparent to-transparent" />
             </div>
-            <div className="absolute bottom-7 right-0 max-w-[180px] rounded-sm border-l-2 border-[#f58220] bg-[#09231f]/90 px-5 py-4 text-xs leading-5 text-white/75">
+            <div className="absolute bottom-7 right-0 max-w-[180px] rounded-sm border-l-2 border-[#f58220] bg-[#0b2d45]/90 px-5 py-4 text-xs leading-5 text-white/75">
               Publicly associated professional: Kenya Ports Authority
             </div>
           </div>
@@ -161,13 +161,13 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1240px] gap-14 lg:grid-cols-[.72fr_1.28fr]">
           <div>
             <p className="eyebrow">About Anderson</p>
-            <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+            <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#174a73]">
               A public-minded
               <span className="block italic text-[#728261]">path of service.</span>
             </h2>
           </div>
 
-          <div className="border-l border-[#17362f]/15 pl-8 lg:pl-14">
+          <div className="border-l border-[#174a73]/15 pl-8 lg:pl-14">
             <p className="text-xl leading-9 text-[#2e453f] sm:text-2xl sm:leading-[1.55]">
               Anderson Mtalaki is a Kenyan engineering and management professional whose career has been closely associated with the maritime, port operations and infrastructure sector.
             </p>
@@ -181,7 +181,7 @@ export default function Home() {
               Anderson&apos;s work has involved port infrastructure and engineering services, including the technical oversight and maintenance environment surrounding cargo-handling equipment. In a February 2023 publication by Kalmar, he discussed KPA&apos;s relationship with port equipment manufacturers, the importance of reliable maintenance and operational flexibility, and the strategic role of the Port of Mombasa in regional trade.
             </p>
 
-            <div className="mt-10 grid gap-px overflow-hidden border-y border-[#17362f]/10 bg-[#17362f]/10 sm:grid-cols-3">
+            <div className="mt-10 grid gap-px overflow-hidden border-y border-[#174a73]/10 bg-[#174a73]/10 sm:grid-cols-3">
               {[
                 ["Background", "Engineering and management"],
                 ["Education", "University of Nairobi"],
@@ -194,7 +194,7 @@ export default function Home() {
               ))}
             </div>
 
-            <div className="mt-10 grid gap-8 border-t border-[#17362f]/10 pt-10 sm:grid-cols-2">
+            <div className="mt-10 grid gap-8 border-t border-[#174a73]/10 pt-10 sm:grid-cols-2">
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
                 <p className="mt-3 leading-7 text-[#5c6b66]">
@@ -217,7 +217,7 @@ export default function Home() {
           <div className="grid items-end gap-8 lg:grid-cols-2">
             <div>
               <p className="eyebrow">Professional journey</p>
-              <h2 className="mt-5 max-w-[700px] font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+              <h2 className="mt-5 max-w-[700px] font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#174a73]">
                 Experience in
                 <span className="block italic text-[#728261]">engineering leadership.</span>
               </h2>
@@ -227,11 +227,11 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-16 border-t border-[#17362f]/15">
-            <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
+          <div className="mt-16 border-t border-[#174a73]/15">
+            <article className="grid gap-5 border-b border-[#174a73]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Engineering career</p>
               <div className="border-l border-[#f58220] pl-6">
-                <h3 className="font-serif text-2xl text-[#17362f]">Principal Mechanical Engineer</h3>
+                <h3 className="font-serif text-2xl text-[#174a73]">Principal Mechanical Engineer</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
                   Anderson&apos;s earlier documented role established his senior engineering base within KPA&apos;s technical and operational environment.
@@ -239,10 +239,10 @@ export default function Home() {
               </div>
             </article>
 
-            <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
+            <article className="grid gap-5 border-b border-[#174a73]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Senior management</p>
               <div className="border-l border-[#f58220] pl-6">
-                <h3 className="font-serif text-2xl text-[#17362f]">General Manager, Engineering Services</h3>
+                <h3 className="font-serif text-2xl text-[#174a73]">General Manager, Engineering Services</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority · 2022–2023 public reporting</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
                   This title was documented in 2022 and 2023 in connection with KPA&apos;s engineering leadership. It is presented as a historical role rather than a statement of his present office.
@@ -253,10 +253,10 @@ export default function Home() {
               </div>
             </article>
 
-            <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
+            <article className="grid gap-5 border-b border-[#174a73]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
               <div className="border-l border-[#f58220] pl-6">
-                <h3 className="font-serif text-2xl text-[#17362f]">Mechanical Engineering and Institutional Leadership</h3>
+                <h3 className="font-serif text-2xl text-[#174a73]">Mechanical Engineering and Institutional Leadership</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
                   His academic background includes mechanical engineering and postgraduate studies. His professional development has also covered project management, strategic management and arbitration.
@@ -265,7 +265,7 @@ export default function Home() {
             </article>
           </div>
 
-          <div className="mt-10 grid gap-8 border-t border-[#17362f]/15 pt-10 lg:grid-cols-2">
+          <div className="mt-10 grid gap-8 border-t border-[#174a73]/15 pt-10 lg:grid-cols-2">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Mentorship & community</p>
               <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
@@ -282,7 +282,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="vision" className="bg-[#17362f] px-5 py-24 text-white lg:px-8 lg:py-32">
+      <section id="vision" className="bg-[#174a73] px-5 py-24 text-white lg:px-8 lg:py-32">
         <div className="mx-auto max-w-[1240px]">
           <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
             <div>
@@ -319,30 +319,30 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#2f7da8]">ZING principles</p>
-              <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+              <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em] text-[#174a73]">
                 What guides
                 <span className="block italic text-[#728261]">the leadership.</span>
               </h2>
             </div>
-            <p className="max-w-[300px] border-l border-[#17362f]/15 pl-5 text-xs leading-6 text-[#6b786f]">
+            <p className="max-w-[300px] border-l border-[#174a73]/15 pl-5 text-xs leading-6 text-[#6b786f]">
               Publicly referenced branding. Wording and use require confirmation from the authorised team.
             </p>
           </div>
 
-          <div className="mt-16 grid overflow-hidden border border-[#17362f]/10 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-16 grid overflow-hidden border border-[#174a73]/10 sm:grid-cols-2 lg:grid-cols-4">
             {[
               ["Z", "Zeal", "Purpose"],
               ["I", "Integrity", "Trust"],
               ["N", "New Vision", "Progress"],
               ["G", "Good Governance", "Accountability"],
             ].map(([letter, title, subtitle], index) => (
-              <article key={letter} className="relative min-h-[290px] border-b border-[#17362f]/10 p-8 last:border-b-0 sm:[&:nth-child(odd)]:border-r lg:border-b-0 lg:border-r lg:last:border-r-0">
-                <span className="absolute right-5 top-3 font-serif text-[110px] leading-none text-[#17362f]/[0.055]">{letter}</span>
+              <article key={letter} className="relative min-h-[290px] border-b border-[#174a73]/10 p-8 last:border-b-0 sm:[&:nth-child(odd)]:border-r lg:border-b-0 lg:border-r lg:last:border-r-0">
+                <span className="absolute right-5 top-3 font-serif text-[110px] leading-none text-[#174a73]/[0.055]">{letter}</span>
                 <div className="relative flex h-full flex-col justify-between">
                   <span className="grid h-10 w-10 place-items-center rounded-full border border-[#f58220]/60 font-serif text-xl text-[#f58220]">{letter}</span>
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#f58220]">0{index + 1}</p>
-                    <h3 className="mt-3 font-serif text-3xl text-[#17362f]">{title}</h3>
+                    <h3 className="mt-3 font-serif text-3xl text-[#174a73]">{title}</h3>
                     <p className="mt-2 text-sm text-[#728261]">{subtitle}</p>
                   </div>
                 </div>
@@ -355,8 +355,8 @@ export default function Home() {
       <section id="contact" className="bg-[#f58220] px-5 py-20 lg:px-8 lg:py-24">
         <div className="mx-auto grid max-w-[1240px] items-center gap-10 lg:grid-cols-[1fr_auto]">
           <div>
-            <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#17362f]/65">Stay connected</p>
-            <h2 className="mt-4 max-w-[760px] font-serif text-[clamp(2.8rem,5vw,5rem)] leading-[0.95] tracking-[-0.04em] text-[#17362f]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#174a73]/65">Stay connected</p>
+            <h2 className="mt-4 max-w-[760px] font-serif text-[clamp(2.8rem,5vw,5rem)] leading-[0.95] tracking-[-0.04em] text-[#174a73]">
               Follow the public journey.
             </h2>
           </div>
@@ -365,7 +365,7 @@ export default function Home() {
               href="https://www.facebook.com/andresen.matlaki"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 rounded-full bg-[#17362f] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#0d2d28]"
+              className="inline-flex items-center gap-3 rounded-full bg-[#174a73] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#12344f]"
             >
               <ExternalLink size={17} /> Facebook <ArrowUpRight size={16} />
             </a>
@@ -373,7 +373,7 @@ export default function Home() {
               href="https://www.instagram.com/anderson.mtalaki"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 rounded-full border border-[#17362f]/30 px-6 py-4 text-sm font-bold text-[#17362f] transition hover:border-[#17362f] hover:bg-[#17362f] hover:text-white"
+              className="inline-flex items-center gap-3 rounded-full border border-[#174a73]/30 px-6 py-4 text-sm font-bold text-[#174a73] transition hover:border-[#174a73] hover:bg-[#174a73] hover:text-white"
             >
               <ExternalLink size={17} /> Instagram <ArrowUpRight size={16} />
             </a>
@@ -381,7 +381,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="bg-[#09231f] px-5 py-10 text-white lg:px-8">
+      <footer className="bg-[#0b2d45] px-5 py-10 text-white lg:px-8">
         <div className="mx-auto flex max-w-[1240px] flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
             <span className="grid h-9 w-9 place-items-center rounded-full border border-[#f58220]/80 font-serif text-sm text-[#f58220]">AM</span>
