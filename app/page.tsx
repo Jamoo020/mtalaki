@@ -294,10 +294,10 @@ export default function Home() {
             </div>
             <div className="lg:pt-10">
               <p className="max-w-[650px] text-xl leading-9 text-white/78">
-                Anderson Mtalaki&apos;s leadership philosophy is grounded in integrity, responsible stewardship and a commitment to inclusive development across Taita-Taveta.
+                I believe in a Taita-Taveta where every community has the opportunity to grow, every person has a chance to thrive, and development creates meaningful opportunities for generations to come.
               </p>
               <p className="mt-5 max-w-[650px] leading-8 text-white/55">
-                The areas below provide a framework for open consultation and public engagement. They are broad themes for discussion, not confirmed policy commitments or promises. As an official development agenda or manifesto is approved, it will guide the website&apos;s future priorities.
+                My vision is centred on responsible leadership, integrity, accountability and inclusive development. I believe our county&apos;s potential can be realised through thoughtful leadership, strong institutions and a shared commitment to progress.
               </p>
             </div>
           </div>
