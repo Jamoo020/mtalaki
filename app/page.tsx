@@ -270,10 +270,10 @@ export default function Home() {
             </div>
             <div className="lg:pt-10">
               <p className="max-w-[650px] text-xl leading-9 text-white/78">
-                Taita-Taveta&apos;s future deserves thoughtful leadership, practical decisions and sustained accountability.
+                Anderson Mtalaki&apos;s leadership philosophy is grounded in integrity, responsible stewardship and a commitment to inclusive development across Taita-Taveta.
               </p>
               <p className="mt-5 max-w-[650px] leading-8 text-white/55">
-                The areas below represent possible themes for public discussion, not confirmed policy commitments. Detailed priorities will be published only after they are formally approved.
+                The areas below provide a framework for open consultation and public engagement. They are broad themes for discussion, not confirmed policy commitments or promises. As an official development agenda or manifesto is approved, it will guide the website&apos;s future priorities.
               </p>
             </div>
           </div>
