@@ -360,14 +360,24 @@ export default function Home() {
               Follow the public journey.
             </h2>
           </div>
-          <a
-            href="https://www.facebook.com/andresen.matlaki"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 rounded-full bg-[#17362f] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#0d2d28]"
-          >
-            <ExternalLink size={17} /> Facebook <ArrowUpRight size={16} />
-          </a>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="https://www.facebook.com/andresen.matlaki"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 rounded-full bg-[#17362f] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#0d2d28]"
+            >
+              <ExternalLink size={17} /> Facebook <ArrowUpRight size={16} />
+            </a>
+            <a
+              href="https://www.instagram.com/anderson.mtalaki"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 rounded-full border border-[#17362f]/30 px-6 py-4 text-sm font-bold text-[#17362f] transition hover:border-[#17362f] hover:bg-[#17362f] hover:text-white"
+            >
+              <ExternalLink size={17} /> Instagram <ArrowUpRight size={16} />
+            </a>
+          </div>
         </div>
       </section>
 
@@ -380,9 +390,6 @@ export default function Home() {
               <p className="mt-1 text-[11px] text-white/40">Taita-Taveta County</p>
             </div>
           </div>
-          <p className="text-[11px] leading-5 text-white/35">
-            Official contact details and campaign information are pending confirmation.
-          </p>
         </div>
       </footer>
     </main>
