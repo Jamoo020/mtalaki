@@ -63,22 +63,22 @@ export default function Home() {
 
   return (
     <main>
-      <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#12344f]/95 backdrop-blur-md">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-[#174a73]/15 bg-[#f58220]/95 backdrop-blur-md">
         <nav className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between px-5 lg:px-8" aria-label="Main navigation">
           <a href="#home" className="group flex items-center gap-3 text-white" aria-label="Anderson Mtalaki - Home">
-            <span className="grid h-10 w-10 place-items-center rounded-full border border-[#f58220]/80 font-serif text-xl text-[#f58220]">AM</span>
+            <span className="grid h-10 w-10 place-items-center rounded-full border border-[#174a73]/70 font-serif text-xl text-[#174a73]">AM</span>
             <span className="hidden text-[13px] font-semibold tracking-[0.16em] sm:block">ANDERSON MTALAKI</span>
           </a>
 
           <div className="hidden items-center gap-7 lg:flex">
             {navigation.map(([label, href]) => (
-              <a key={href} href={href} className="nav-link text-[13px] font-medium text-white/75">
+              <a key={href} href={href} className="nav-link text-[13px] font-medium text-[#174a73]/85">
                 {label}
               </a>
             ))}
           </div>
 
-          <a href="#contact" className="hidden rounded-full border border-[#f58220]/70 px-5 py-2.5 text-xs font-semibold text-[#ff9d3d] transition hover:bg-[#f58220] hover:text-[#12344f] lg:block">
+          <a href="#contact" className="hidden rounded-full border border-[#174a73]/50 px-5 py-2.5 text-xs font-semibold text-[#174a73] transition hover:bg-[#174a73] hover:text-white lg:block">
             Get in touch
           </a>
 
@@ -95,7 +95,7 @@ export default function Home() {
         </nav>
 
         {menuOpen && (
-          <div id="mobile-menu" className="border-t border-white/10 bg-[#12344f] px-5 py-5 lg:hidden">
+          <div id="mobile-menu" className="border-t border-[#174a73]/15 bg-[#f58220] px-5 py-5 lg:hidden">
             <div className="mx-auto flex max-w-[1240px] flex-col">
               {navigation.map(([label, href]) => (
                 <a key={href} href={href} onClick={() => setMenuOpen(false)} className="border-b border-white/10 py-3 text-sm text-white/80">
@@ -107,31 +107,31 @@ export default function Home() {
         )}
       </header>
 
-      <section id="home" className="relative min-h-[760px] overflow-hidden bg-[#12344f] text-white pt-[76px]">
+      <section id="home" className="relative min-h-[760px] overflow-hidden bg-[#f58220] text-white pt-[76px]">
         <div className="absolute inset-0 hero-grid opacity-35" aria-hidden="true" />
         <div className="absolute -right-28 top-24 h-[480px] w-[480px] rounded-full bg-[#f58220]/10 blur-[100px]" aria-hidden="true" />
 
         <div className="relative mx-auto grid min-h-[684px] max-w-[1240px] items-center gap-10 px-5 py-16 lg:grid-cols-[1.08fr_.92fr] lg:px-8">
           <div className="relative z-10 max-w-[650px]">
             <div className="mb-7 flex items-center gap-3">
-              <span className="h-px w-12 bg-[#f58220]" />
-              <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#ff9d3d]">Leadership for Taita-Taveta</p>
+              <span className="h-px w-12 bg-[#174a73]" />
+              <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#174a73]">Leadership for Taita-Taveta</p>
             </div>
             <h1 className="font-serif text-[clamp(3.7rem,8vw,7.2rem)] leading-[0.86] tracking-[-0.055em]">
               Anderson
-              <span className="mt-3 block text-[#f58220] italic">Mtalaki</span>
+              <span className="mt-3 block text-[#174a73] italic">Mtalaki</span>
             </h1>
             <p className="mt-8 max-w-[550px] text-base font-semibold leading-8 tracking-[0.02em] text-white/82 sm:text-lg">
-              Engineer <span className="mx-2 text-[#f58220]" aria-hidden="true">|</span> Governor 2027 <span className="mx-2 text-[#f58220]" aria-hidden="true">|</span> Taita-Taveta County
+              Engineer <span className="mx-2 text-[#174a73]" aria-hidden="true">|</span> Governor 2027 <span className="mx-2 text-[#174a73]" aria-hidden="true">|</span> Taita-Taveta County
             </p>
             <p className="mt-5 max-w-[550px] text-lg leading-8 text-white/72">
               Engineering leadership, public service and a belief in accountable progress for the people of Taita-Taveta County
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#f58220] px-6 py-4 text-sm font-bold text-[#12344f] transition hover:bg-[#ff9d3d]">
+              <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#174a73] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#12344f]">
                 Meet Anderson <ArrowDown size={16} />
               </a>
-              <a href="#vision" className="inline-flex items-center gap-3 rounded-full border border-white/20 px-6 py-4 text-sm font-semibold text-white transition hover:border-[#f58220] hover:text-[#ff9d3d]">
+              <a href="#vision" className="inline-flex items-center gap-3 rounded-full border border-[#174a73]/50 px-6 py-4 text-sm font-semibold text-[#174a73] transition hover:border-[#174a73] hover:bg-[#174a73] hover:text-white">
                 Explore the vision
               </a>
             </div>
@@ -139,7 +139,7 @@ export default function Home() {
 
           <div className="relative mx-auto h-[520px] w-full max-w-[470px] lg:h-[610px]">
             <div className="absolute inset-x-3 bottom-0 top-12 rounded-t-[240px] border border-[#f58220]/25" />
-            <div className="absolute bottom-0 left-1/2 h-[560px] w-[420px] -translate-x-1/2 overflow-hidden rounded-t-[210px] bg-[#1d5275] lg:h-[590px]">
+            <div className="absolute bottom-0 left-1/2 h-[560px] w-[420px] -translate-x-1/2 overflow-hidden rounded-t-[210px] bg-[#174a73] lg:h-[590px]">
               <Image
                 src="/images/Anderson-Mtaliki-photo-KPA.png"
                 alt="Portrait of Anderson M. Mtalaki"
@@ -282,14 +282,14 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="vision" className="bg-[#174a73] px-5 py-24 text-white lg:px-8 lg:py-32">
+      <section id="vision" className="bg-[#f58220] px-5 py-24 text-white lg:px-8 lg:py-32">
         <div className="mx-auto max-w-[1240px]">
           <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#f58220]">Vision & priorities</p>
+              <p className="text-[11px] font-bold uppercase tracking-[0.24em] text-[#174a73]">Vision & priorities</p>
               <h2 className="mt-5 font-serif text-[clamp(3rem,5vw,5.4rem)] leading-[0.95] tracking-[-0.04em]">
                 A framework for
-                <span className="block italic text-[#f58220]">shared progress.</span>
+                <span className="block italic text-[#174a73]">shared progress.</span>
               </h2>
             </div>
             <div className="lg:pt-10">
@@ -305,7 +305,7 @@ export default function Home() {
           <div className="mt-16 grid border-l border-t border-white/10 sm:grid-cols-2 lg:grid-cols-3">
             {visionAreas.map(({ title, icon: Icon, description }) => (
               <article key={title} className="group min-h-[260px] border-b border-r border-white/10 p-7 transition hover:bg-white/[0.035]">
-                <Icon className="text-[#f58220]" size={22} strokeWidth={1.6} />
+                <Icon className="text-[#174a73]" size={22} strokeWidth={1.6} />
                 <h3 className="mt-8 font-serif text-2xl">{title}</h3>
                 <p className="mt-4 max-w-[330px] text-sm leading-7 text-white/60">{description}</p>
               </article>
@@ -381,13 +381,13 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="bg-[#0b2d45] px-5 py-10 text-white lg:px-8">
+      <footer className="bg-[#f58220] px-5 py-10 text-[#174a73] lg:px-8">
         <div className="mx-auto flex max-w-[1240px] flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
-            <span className="grid h-9 w-9 place-items-center rounded-full border border-[#f58220]/80 font-serif text-sm text-[#f58220]">AM</span>
+            <span className="grid h-9 w-9 place-items-center rounded-full border border-[#174a73]/70 font-serif text-sm text-[#174a73]">AM</span>
             <div>
               <p className="text-xs font-semibold tracking-[0.14em]">ANDERSON MTALAKI</p>
-              <p className="mt-1 text-[11px] text-white/40">Taita-Taveta County</p>
+              <p className="mt-1 text-[11px] text-[#174a73]/70">Taita-Taveta County</p>
             </div>
           </div>
         </div>
