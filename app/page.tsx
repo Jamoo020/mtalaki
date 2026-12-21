@@ -232,10 +232,10 @@ export default function Home() {
             <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
               <div className="border-l border-[#d0b36a] pl-6">
-                <h3 className="font-serif text-2xl text-[#17362f]">Mechanical engineering and institutional leadership</h3>
-                <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi · exact award titles subject to verification</p>
+                <h3 className="font-serif text-2xl text-[#17362f]">Mechanical Engineering and Institutional Leadership</h3>
+                <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
-                  His public profile lists mechanical engineering and postgraduate studies. Professional development includes project management, strategic management and arbitration. No additional registration or qualification is asserted beyond the public profile.
+                  His academic background includes mechanical engineering and postgraduate studies. His professional development has also covered project management, strategic management and arbitration.
                 </p>
               </div>
             </article>
