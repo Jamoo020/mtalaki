@@ -145,19 +145,19 @@ export default function Home() {
               Anderson Mtalaki is a Kenyan engineering and management professional whose career has been closely associated with the maritime, port operations and infrastructure sector.
             </p>
             <p className="mt-7 max-w-[720px] leading-8 text-[#5c6b66]">
-              Through his professional journey at the Kenya Ports Authority (KPA), he has been involved in the technical and operational environment that supports Kenya&apos;s maritime trade and the movement of cargo across East and Central Africa.
+              Through his professional journey at the Kenya Ports Authority (KPA), Anderson has worked within the technical and operational environment that supports maritime trade and the movement of cargo across East and Central Africa. His experience has placed him at the intersection of engineering services, operational reliability and institutional management.
             </p>
             <p className="mt-5 max-w-[720px] leading-8 text-[#5c6b66]">
-              His professional experience includes engineering and technical management responsibilities at KPA. He has served as Principal Mechanical Engineer and subsequently held the position of General Manager, Engineering Services, documented in public reporting in 2022 and 2023.
+              His documented career includes the role of Principal Mechanical Engineer and, at a later stage, General Manager, Engineering Services. Public reporting in 2022 and 2023 identifies him in the senior engineering management role.
             </p>
             <p className="mt-5 max-w-[720px] leading-8 text-[#5c6b66]">
-              Anderson&apos;s work has brought him into contact with port infrastructure, engineering services, cargo-handling equipment, operational efficiency and institutional management.
+              Anderson&apos;s work has involved port infrastructure and engineering services, including the technical oversight and maintenance environment surrounding cargo-handling equipment. In a February 2023 publication by Kalmar, he discussed KPA&apos;s relationship with port equipment manufacturers, the importance of reliable maintenance and operational flexibility, and the strategic role of the Port of Mombasa in regional trade.
             </p>
 
             <div className="mt-10 grid gap-px overflow-hidden border-y border-[#17362f]/10 bg-[#17362f]/10 sm:grid-cols-3">
               {[
                 ["Background", "Engineering and management"],
-                ["Education", "BSc Mechanical Engineering"],
+                ["Education", "University of Nairobi"],
                 ["Community work", "Undugu Mentorship Initiative"],
               ].map(([label, value]) => (
                 <div key={label} className="bg-[#f4f1e8] px-5 py-6">
@@ -171,13 +171,13 @@ export default function Home() {
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
                 <p className="mt-3 leading-7 text-[#5c6b66]">
-                  Anderson&apos;s publicly available profile identifies the University of Nairobi as part of his academic background, including a Bachelor of Science in Mechanical Engineering and a Master&apos;s degree.
+                  His publicly available profile identifies the University of Nairobi as part of his academic background, with a Bachelor of Science in Mechanical Engineering and a Master&apos;s award or qualification listed, subject to final verification of the exact title.
                 </p>
               </div>
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Leadership development</p>
                 <p className="mt-3 leading-7 text-[#5c6b66]">
-                  His professional development includes project management, strategic management and arbitration. His research examined cultural influences in strategic change implementation in state corporations, using the Kenya Ports Authority as a case study.
+                  His development has included project management, strategic management and arbitration. His listed research interest examined cultural influences in strategic change implementation in state corporations, using KPA as a case study.
                 </p>
               </div>
             </div>
@@ -200,35 +200,40 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-16 grid border-t border-[#17362f]/15 lg:grid-cols-2">
-            <article className="border-b border-[#17362f]/15 py-9 lg:border-r lg:pr-10">
-              <div className="flex items-start gap-5">
-                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#17362f] text-[#d4c078]"><Building2 size={20} /></span>
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Publicly reported role</p>
-                  <h3 className="mt-3 font-serif text-2xl text-[#17362f]">General Manager, Engineering Services</h3>
-                  <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority</p>
-                  <p className="mt-5 max-w-[480px] text-sm leading-7 text-[#6a7973]">
-                    This senior management role was documented in public reporting in 2022 and 2023. His responsibilities have been associated with engineering services and technical management.
-                  </p>
-                  <p className="mt-3 max-w-[480px] text-sm leading-7 text-[#6a7973]">
-                    In a February 2023 Kalmar publication, Anderson discussed KPA&apos;s relationship with reliable port equipment, maintenance, operational flexibility and efficiency.
-                  </p>
-                </div>
+          <div className="mt-16 border-t border-[#17362f]/15">
+            <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Engineering career</p>
+              <div className="border-l border-[#d0b36a] pl-6">
+                <h3 className="font-serif text-2xl text-[#17362f]">Principal Mechanical Engineer</h3>
+                <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority</p>
+                <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
+                  Anderson&apos;s earlier documented role established his senior engineering base within KPA&apos;s technical and operational environment.
+                </p>
               </div>
             </article>
 
-            <article className="border-b border-[#17362f]/15 py-9 lg:pl-10">
-              <div className="flex items-start gap-5">
-                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[#17362f]/20 text-[#17362f]"><GraduationCap size={20} /></span>
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Education & training</p>
-                  <h3 className="mt-3 font-serif text-2xl text-[#17362f]">Engineering and management background</h3>
-                  <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi</p>
-                  <p className="mt-5 max-w-[480px] text-sm leading-7 text-[#6a7973]">
-                    Anderson&apos;s publicly available profile lists a Bachelor of Science in Mechanical Engineering and a Master&apos;s degree.
-                  </p>
-                </div>
+            <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Senior management</p>
+              <div className="border-l border-[#d0b36a] pl-6">
+                <h3 className="font-serif text-2xl text-[#17362f]">General Manager, Engineering Services</h3>
+                <p className="mt-2 text-sm font-semibold text-[#596861]">Kenya Ports Authority · 2022–2023 public reporting</p>
+                <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
+                  This title was documented in 2022 and 2023 in connection with KPA&apos;s engineering leadership. It is presented as a historical role rather than a statement of his present office.
+                </p>
+                <p className="mt-3 max-w-[760px] text-sm leading-7 text-[#6a7973]">
+                  In February 2023, Anderson contributed to an international Kalmar publication on cargo-handling equipment, maintenance and operational efficiency.
+                </p>
+              </div>
+            </article>
+
+            <article className="grid gap-5 border-b border-[#17362f]/15 py-9 md:grid-cols-[180px_1fr] md:gap-10">
+              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
+              <div className="border-l border-[#d0b36a] pl-6">
+                <h3 className="font-serif text-2xl text-[#17362f]">Mechanical engineering and institutional leadership</h3>
+                <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi · exact award titles subject to verification</p>
+                <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
+                  His public profile lists mechanical engineering and postgraduate studies. Professional development includes project management, strategic management and arbitration. No additional registration or qualification is asserted beyond the public profile.
+                </p>
               </div>
             </article>
           </div>
@@ -237,7 +242,7 @@ export default function Home() {
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Mentorship & community</p>
               <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
-                Anderson&apos;s public profile identifies involvement in the Undugu Mentorship Initiative dating back to December 2010. The initiative supports students through mentorship, personal development and exposure to guidance.
+                Anderson&apos;s public profile identifies involvement with the Undugu Mentorship Initiative dating back to December 2010. His publicly documented interests also include institutional management and community welfare.
               </p>
             </div>
             <div>
