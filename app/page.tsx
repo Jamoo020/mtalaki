@@ -97,8 +97,8 @@ export default function Home() {
               Anderson
               <span className="mt-3 block text-[#d4c078] italic">Mtalaki</span>
             </h1>
-            <p className="mt-8 max-w-[550px] text-lg leading-8 text-white/72">
-              Engineering leadership, public service and a belief in accountable progress for the people of Taita-Taveta County.
+            <p className="mt-8 max-w-[550px] text-base font-semibold leading-8 tracking-[0.02em] text-white/82 sm:text-lg">
+              Engineer <span className="mx-2 text-[#d4c078]" aria-hidden="true">|</span> Governor 2027 <span className="mx-2 text-[#d4c078]" aria-hidden="true">|</span> Taita-Taveta County
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <a href="#about" className="inline-flex items-center gap-3 rounded-full bg-[#d0b36a] px-6 py-4 text-sm font-bold text-[#0d2d28] transition hover:bg-[#e2ca87]">
