@@ -198,13 +198,13 @@ export default function Home() {
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Education & academic background</p>
                 <p className="mt-3 leading-7 text-[#5c6b66]">
-                  Anderson&apos;s academic journey has been shaped by his interest in engineering, innovation and problem-solving. He pursued a Bachelor of Science in Mechanical Engineering at the University of Nairobi and has continued to build his knowledge through postgraduate studies.
+                  My academic journey has been shaped by my interest in engineering, innovation and problem-solving. I pursued a Bachelor of Science in Mechanical Engineering at the University of Nairobi and have continued to build my knowledge through postgraduate studies.
                 </p>
               </div>
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Leadership & professional development</p>
                 <p className="mt-3 leading-7 text-[#5c6b66]">
-                  Throughout his professional journey, Anderson has developed a strong interest in strategic leadership, project management and institutional development. His professional development has also exposed him to strategic management and arbitration. His academic research explored how organisational culture influences strategic change in state corporations, using the Kenya Ports Authority as a case study.
+                  Throughout my professional journey, I have developed a strong interest in strategic leadership, project management and institutional development. My professional development has also exposed me to strategic management and arbitration. My academic research explored how organisational culture influences strategic change in state corporations, using the Kenya Ports Authority as a case study.
                 </p>
               </div>
             </div>
@@ -259,7 +259,7 @@ export default function Home() {
                 <h3 className="font-serif text-2xl text-[#174a73]">Mechanical Engineering and Institutional Leadership</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
-                  Anderson&apos;s academic journey includes a Bachelor of Science in Mechanical Engineering at the University of Nairobi and postgraduate studies. His professional development has also covered strategic leadership, project management, strategic management and arbitration.
+                  My academic journey includes a Bachelor of Science in Mechanical Engineering at the University of Nairobi and postgraduate studies. My professional development has also covered strategic leadership, project management, strategic management and arbitration.
                 </p>
               </div>
             </article>
@@ -269,13 +269,13 @@ export default function Home() {
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Mentorship & community</p>
               <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
-                Anderson believes that investing in people is one of the most meaningful ways to contribute to society. His involvement with the Undugu Mentorship Initiative dates back to December 2010, reflecting his longstanding interest in mentorship, guidance and community development.
+                I believe that investing in people is one of the most meaningful ways to contribute to society. My involvement with the Undugu Mentorship Initiative dates back to December 2010, reflecting my longstanding interest in mentorship, guidance and community development.
               </p>
             </div>
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Looking towards Taita-Taveta</p>
               <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
-                His aspiration to serve Taita-Taveta County as Governor in 2027 comes from his desire to contribute to the county&apos;s future and the wellbeing of its people. He believes leadership should be guided by integrity, accountability, inclusivity and a clear commitment to public service. As he pursues this aspiration under the ODM party, he looks forward to engaging with the people of Taita-Taveta and understanding their hopes for the county.
+                My aspiration to serve Taita-Taveta County as Governor in 2027 comes from my desire to contribute to the county&apos;s future and the wellbeing of its people. I believe leadership should be guided by integrity, accountability, inclusivity and a clear commitment to public service. As I pursue this aspiration under the ODM party, I look forward to engaging with the people of Taita-Taveta and understanding their hopes for our county.
               </p>
             </div>
           </div>
