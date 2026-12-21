@@ -29,7 +29,7 @@ const visionAreas = [
   {
     title: "Economic Opportunity",
     icon: BriefcaseBusiness,
-    description: "From Voi&apos;s business centres to enterprises across Taita-Taveta, local economic growth begins with creating opportunities for people to build sustainable livelihoods.",
+    description: "From Voi's business centres to enterprises across Taita-Taveta, local economic growth begins with creating opportunities for people to build sustainable livelihoods.",
   },
   {
     title: "Infrastructure",
