@@ -196,15 +196,15 @@ export default function Home() {
 
             <div className="mt-10 grid gap-8 border-t border-[#174a73]/10 pt-10 sm:grid-cols-2">
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Education & development</p>
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Education & academic background</p>
                 <p className="mt-3 leading-7 text-[#5c6b66]">
-                  His publicly available profile identifies the University of Nairobi as part of his academic background, with a Bachelor of Science in Mechanical Engineering and a Master&apos;s award or qualification listed, subject to final verification of the exact title.
+                  Anderson&apos;s academic journey has been shaped by his interest in engineering, innovation and problem-solving. He pursued a Bachelor of Science in Mechanical Engineering at the University of Nairobi and has continued to build his knowledge through postgraduate studies.
                 </p>
               </div>
               <div>
-                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Leadership development</p>
+                <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#728261]">Leadership & professional development</p>
                 <p className="mt-3 leading-7 text-[#5c6b66]">
-                  His development has included project management, strategic management and arbitration. His listed research interest examined cultural influences in strategic change implementation in state corporations, using KPA as a case study.
+                  Throughout his professional journey, Anderson has developed a strong interest in strategic leadership, project management and institutional development. His professional development has also exposed him to strategic management and arbitration. His academic research explored how organisational culture influences strategic change in state corporations, using the Kenya Ports Authority as a case study.
                 </p>
               </div>
             </div>
@@ -259,7 +259,7 @@ export default function Home() {
                 <h3 className="font-serif text-2xl text-[#174a73]">Mechanical Engineering and Institutional Leadership</h3>
                 <p className="mt-2 text-sm font-semibold text-[#596861]">University of Nairobi</p>
                 <p className="mt-4 max-w-[760px] text-sm leading-7 text-[#6a7973]">
-                  His academic background includes mechanical engineering and postgraduate studies. His professional development has also covered project management, strategic management and arbitration.
+                  Anderson&apos;s academic journey includes a Bachelor of Science in Mechanical Engineering at the University of Nairobi and postgraduate studies. His professional development has also covered strategic leadership, project management, strategic management and arbitration.
                 </p>
               </div>
             </article>
@@ -269,13 +269,13 @@ export default function Home() {
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Mentorship & community</p>
               <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
-                Anderson&apos;s public profile identifies involvement with the Undugu Mentorship Initiative dating back to December 2010. His publicly documented interests also include institutional management and community welfare.
+                Anderson believes that investing in people is one of the most meaningful ways to contribute to society. His involvement with the Undugu Mentorship Initiative dates back to December 2010, reflecting his longstanding interest in mentorship, guidance and community development.
               </p>
             </div>
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#728261]">Looking towards Taita-Taveta</p>
               <p className="mt-3 max-w-[540px] leading-7 text-[#66756f]">
-                Anderson has been publicly reported as aspiring to contest the Taita-Taveta County governorship in the 2027 General Election. His professional experience informs the public profile he brings to county leadership.
+                His aspiration to serve Taita-Taveta County as Governor in 2027 comes from his desire to contribute to the county&apos;s future and the wellbeing of its people. He believes leadership should be guided by integrity, accountability, inclusivity and a clear commitment to public service. As he pursues this aspiration under the ODM party, he looks forward to engaging with the people of Taita-Taveta and understanding their hopes for the county.
               </p>
             </div>
           </div>
