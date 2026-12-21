@@ -308,7 +308,6 @@ export default function Home() {
                 <Icon className="text-[#d4c078]" size={22} strokeWidth={1.6} />
                 <h3 className="mt-8 font-serif text-2xl">{title}</h3>
                 <p className="mt-4 max-w-[330px] text-sm leading-7 text-white/60">{description}</p>
-                <p className="mt-5 text-xs uppercase tracking-[0.14em] text-white/35">Area for consultation</p>
               </article>
             ))}
           </div>
